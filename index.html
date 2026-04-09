@@ -63,42 +63,48 @@
     <section id="shop" class="products featured">
         <h2>Featured Products</h2>
         <div class="products-grid">
-            <div class="product-card">
+            <div class="product-card" data-id="1" data-name="Elegant Evening Dress" data-price="299" data-img="Images/download (5).jpg">
                 <img src="Images/download (5).jpg" alt="Stylish Dress">
                 <h3>Elegant Evening Dress</h3>
                 <p class="price">$299</p>
                 <button class="add-cart">Add to Cart</button>
             </div>
-            <div class="product-card">
+
+            <div class="product-card" data-id="2" data-name="Designer Leather Jacket" data-price="499" data-img="Images/download (6).jpg">
                 <img src="Images/download (6).jpg" alt="Designer Jacket">
                 <h3>Designer Leather Jacket</h3>
                 <p class="price">$499</p>
                 <button class="add-cart">Add to Cart</button>
             </div>
-            <div class="product-card">
+
+            <div class="product-card" data-id="3" data-name="Striped Wide Leg Pants" data-price="189" data-img="Images/download (7).jpg">
                 <img src="Images/download (7).jpg" alt="Luxury Pants">
                 <h3>Striped Wide Leg Pants</h3>
                 <p class="price">$189</p>
                 <button class="add-cart">Add to Cart</button>
             </div>
-            <div class="product-card">
+
+            <div class="product-card" data-id="4" data-name="Street Loose Pants" data-price="159" data-img="Images/Men's Solid Color Zipper Decor Fashionable Street Loose Pants.jpg">
                 <img src="Images/Men's Solid Color Zipper Decor Fashionable Street Loose Pants.jpg" alt="Loose Pants">
                 <h3>Street Loose Pants</h3>
                 <p class="price">$159</p>
                 <button class="add-cart">Add to Cart</button>
             </div>
-            <div class="product-card">
+
+            <div class="product-card" data-id="5" data-name="Native Shirt" data-price="129" data-img="Images/download (8).jpg">
                 <img src="Images/download (8).jpg" alt="Shirt">
                 <h3>Native Shirt</h3>
                 <p class="price">$129</p>
                 <button class="add-cart">Add to Cart</button>
             </div>
-            <div class="product-card">
+
+            <div class="product-card" data-id="6" data-name="Fall Lookbook Outfit" data-price="399" data-img="Images/download (9).jpg">
                 <img src="Images/download (9).jpg" alt="Outfit">
                 <h3>Fall Lookbook Outfit</h3>
                 <p class="price">$399</p>
                 <button class="add-cart">Add to Cart</button>
             </div>
+
         </div>
     </section>
 
@@ -106,24 +112,27 @@
     <section id="new" class="products new-arrivals">
         <h2>New Arrivals</h2>
         <div class="products-grid">
-            <div class="product-card">
+            <div class="product-card" data-id="7" data-name="Civil Collection Fall 2026" data-price="599" data-img="Images/Civil Collection _ Fall 2025 _ Lookbook _ Fear of….jpg">
                 <img src="Images/Civil Collection _ Fall 2025 _ Lookbook _ Fear of….jpg" alt="Fall Lookbook">
                 <h3>Civil Collection Fall 2026</h3>
                 <p class="price">$599</p>
                 <button class="add-cart">Add to Cart</button>
             </div>
-            <div class="product-card">
+
+            <div class="product-card" data-id="8" data-name="New Season Outfit" data-price="349" data-img="Images/download (10).jpg">
                 <img src="Images/download (10).jpg" alt="New Outfit">
                 <h3>New Season Outfit</h3>
                 <p class="price">$349</p>
                 <button class="add-cart">Add to Cart</button>
             </div>
-            <div class="product-card">
+
+            <div class="product-card" data-id="9" data-name="New Comfy Outfit" data-price="300" data-img="Images/Native shirts_.jpg">
                 <img src="Images/Native shirts_.jpg" alt="New Outfit">
                 <h3>New Comfy Outfit</h3>
                 <p class="price">$300</p>
                 <button class="add-cart">Add to Cart</button>
             </div>
+
         </div>
     </section>
 
@@ -207,6 +216,31 @@
         </div>
     </footer>
 
+    <!-- Cart Overlay -->
+    <div class="cart-overlay"></div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="cart-close">&times;</button>
+        </div>
+        <div class="empty-cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <p>Your cart is empty</p>
+            <a href="#shop" class="cta-button">Start Shopping</a>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="cart-total-price">$0.00</span>
+            </div>
+            <button class="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
     <script src="script.js"></script>
 </body>
+
 </html>

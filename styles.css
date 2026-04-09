@@ -67,9 +67,14 @@ body {
     gap: 2rem;
 }
 
+.nav-menu li{
+    display: flex;
+}
+
 .nav-menu a {
     text-decoration: none;
     color: var(--black);
+    width: 100%;
     font-weight: 400;
     transition: color 0.3s ease;
     position: relative;
@@ -892,7 +897,7 @@ footer {
     width: 100%;
     padding: 1rem;
     background: var(--gold);
-    color: var(--black);
+    color: var(--white);
     border: none;
     border-radius: 10px;
     font-weight: 600;

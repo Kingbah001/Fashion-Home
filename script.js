@@ -74,6 +74,7 @@ const cartIcon = document.getElementById('cartIcon');
 const cartIconCount = cartIcon.querySelector('.cart-count');
 const cartSidebar = document.querySelector('.cart-sidebar');
 const cartOverlay = document.querySelector('.cart-overlay');
+const cartShopping = document.querySelector('.shopping');
 
 function updateCartCount() {
     const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
@@ -84,12 +85,14 @@ function updateCartCount() {
 function openCart() {
     cartSidebar.classList.add('active');
     cartOverlay.classList.add('active');
+    cartShopping.classList.add('.shopping');
     updateCartUI();
 }
 
 function closeCart() {
     cartSidebar.classList.remove('active');
     cartOverlay.classList.remove('active');
+    cartShopping.classList.remove('active');
 }
 
 function updateCartUI() {

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FashionHome - Luxury Fashion Collection 2026</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                Fashion<span>Home</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#new">New Arrivals</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <span class="cart-icon" id="cartIcon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count">0</span>
+                </span>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="overlay"></div>
+        <div class="hero-bg" id="heroBg">
+            <img src="Images/download.jpg" alt="Hero Image 1" class="hero-image active">
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">New Collection 2026</h1>
+            <p class="hero-subtitle">Discover the latest luxury fashion trends</p>
+            <a href="#shop" class="cta-button">Shop Now</a>
+        </div>
+        <div class="hero-thumbnails">
+            <img src="Images/download.jpg" alt="Thumb 1" data-img="Images/download.jpg" class="thumb active">
+            <img src="Images/download (1).jpg" alt="Thumb 2" data-img="Images/download (1).jpg" class="thumb">
+            <img src="Images/download (2).jpg" alt="Thumb 3" data-img="Images/download (2).jpg" class="thumb">
+            <img src="Images/download (3).jpg" alt="Thumb 4" data-img="Images/download (3).jpg" class="thumb">
+            <img src="Images/download (4).jpg" alt="Thumb 5" data-img="Images/download (4).jpg" class="thumb">
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="shop" class="products featured">
+        <h2>Featured Products</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="Images/download (5).jpg" alt="Stylish Dress">
+                <h3>Elegant Evening Dress</h3>
+                <p class="price">$299</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="Images/download (6).jpg" alt="Designer Jacket">
+                <h3>Designer Leather Jacket</h3>
+                <p class="price">$499</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="Images/download (7).jpg" alt="Luxury Pants">
+                <h3>Striped Wide Leg Pants</h3>
+                <p class="price">$189</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="Images/Men's Solid Color Zipper Decor Fashionable Street Loose Pants.jpg" alt="Loose Pants">
+                <h3>Street Loose Pants</h3>
+                <p class="price">$159</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="Images/download (8).jpg" alt="Shirt">
+                <h3>Native Shirt</h3>
+                <p class="price">$129</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="Images/download (9).jpg" alt="Outfit">
+                <h3>Fall Lookbook Outfit</h3>
+                <p class="price">$399</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section id="new" class="products new-arrivals">
+        <h2>New Arrivals</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="Images/Civil Collection _ Fall 2025 _ Lookbook _ Fear of….jpg" alt="Fall Lookbook">
+                <h3>Civil Collection Fall 2026</h3>
+                <p class="price">$599</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="Images/download (10).jpg" alt="New Outfit">
+                <h3>New Season Outfit</h3>
+                <p class="price">$349</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="Images/Native shirts_.jpg" alt="New Outfit">
+                <h3>New Comfy Outfit</h3>
+                <p class="price">$300</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-image">
+                <img src="Images/Men's Casual Commuter Striped Wide Leg Pants Men Pinstripe Pants Men Wide Leg Pants Pleated Pants Pinstripe Pants Men Dress Pants, Fall.jpg" alt="Brand Story">
+            </div>
+            <div class="about-text">
+                <h2>About Fashion<span>Home</span></h2>
+                <p>Discover timeless elegance with FashionHome. Our collections blend luxury craftsmanship with contemporary design, inspired by the world's leading fashion trends. Join us in redefining style for 2026.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <h2>What Our Customers Say</h2>
+        <div class="testimonial-slider">
+            <div class="testimonial active">
+                <p>"Absolutely stunning collection! The quality is unmatched."</p>
+                <h4>- Sarah M.</h4>
+            </div>
+            <div class="testimonial">
+                <p>"Perfect fit and luxurious fabrics. Highly recommend!"</p>
+                <h4>- James L.</h4>
+            </div>
+            <div class="testimonial">
+                <p>"Best fashion experience online. Fast shipping too."</p>
+                <h4>- Emily R.</h4>
+            </div>
+        </div>
+        <div class="slider-buttons">
+            <button class="prev"><</button>
+            <button class="next">></button>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <h2>Stay Updated</h2>
+        <p>Subscribe for exclusive offers and new arrivals</p>
+        <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Fashion<span>Home</span></h3>
+                <p>Luxury fashion for the modern world.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#new">New Arrivals</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: info@fashionhome.com</p>
+                <p>Phone: (123) 456-7890</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 FashionHome. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
